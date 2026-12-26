@@ -1,0 +1,184 @@
+{
+  "sites": [
+    {
+      "name": "🎬 LIBVIO·Speedo",
+      "type": 3,
+      "api": "csp_libvio_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/libvio-xptv-9cdd8a.js"
+    },
+    {
+      "name": "🎬 白嫖者·Speedo",
+      "type": 3,
+      "api": "csp_baipiaozhe_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/baipiaozhe-xptv-9cdd8a.js"
+    },
+    {
+      "name": "🎬 PPnix·Speedo",
+      "type": 3,
+      "api": "csp_ppnix_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/ppnix-xptv-9cdd8a.js"
+    },
+    {
+      "name": "🤖 爱看机器人·Speedo",
+      "type": 3,
+      "api": "csp_ikanbot_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/ikanbot-xptv-9cdd8a.js"
+    },
+    {
+      "name": "📺 Destiny TV·Speedo",
+      "type": 3,
+      "api": "csp_destiny_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/destiny-xptv-9cdd8a.js"
+    },
+    {
+      "name": "🦆 看看鸭·Speedo",
+      "type": 3,
+      "api": "csp_kankanya_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/kankanya-xptv-9cdd8a.js"
+    },
+    {
+      "name": "🎬 欧乐影院·Speedo",
+      "type": 3,
+      "api": "csp_ole_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/ole-xptv-9cdd8a.js"
+    },
+    {
+      "name": "🎞️ 蒙太奇影视·Speedo",
+      "type": 3,
+      "api": "csp_mtq_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/mtq-xptv-9cdd8a.js"
+    },
+    {
+      "name": "🏭 厂长资源·Speedo",
+      "type": 3,
+      "api": "csp_4kcz_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/4kcz-xptv-9cdd8a.js"
+    },
+    {
+      "name": "💧 无水印资源·Speedo",
+      "type": 3,
+      "api": "csp_wsyzy_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/wsyzy-xptv-9cdd8a.js"
+    },
+    {
+      "name": "🎞️ 懂片帝·Speedo",
+      "type": 3,
+      "api": "csp_dongpian_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/dongpian-xptv-9cdd8a.js"
+    },
+    {
+      "name": "📼 4KVM·Speedo",
+      "type": 3,
+      "api": "csp_4kvm_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/4kvm-xptv-9cdd8a.js"
+    },
+    {
+      "name": "🎬 555影视·Speedo",
+      "type": 3,
+      "api": "csp_555mov_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/555mov-xptv-9cdd8a.js"
+    },
+    {
+      "name": "🌸 路漫漫·Speedo",
+      "type": 3,
+      "api": "csp_lmm21_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/lmm21-xptv-9cdd8a.js"
+    },
+    {
+      "name": "💖 GiriGiri·Speedo",
+      "type": 3,
+      "api": "csp_girigiri_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/girigiri-xptv-9cdd8a.js"
+    },
+    {
+      "name": "🇺🇸 美剧2046·Speedo",
+      "type": 3,
+      "api": "csp_mj2046_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/mj2046-xptv-9cdd8a.js"
+    },
+    {
+      "name": "🍁 枫叶影院·Speedo",
+      "type": 3,
+      "api": "csp_maihaolian_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/maihaolian-xptv-9cdd8a.js"
+    },
+    {
+      "name": "🎬 片库·Speedo",
+      "type": 3,
+      "api": "csp_pianku_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/pianku-xptv-9cdd8a.js"
+    },
+    {
+      "name": "🎬 米诺4K·Speedo",
+      "type": 3,
+      "api": "csp_minuo4k_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/minuo4k-xptv-9cdd8a.js"
+    },
+    {
+      "name": "🍉 瓜子影视·Speedo",
+      "type": 3,
+      "api": "csp_gzys_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/gzys-xptv-9cdd8a.js"
+    },
+    {
+      "name": "🦊 茶杯狐·Speedo",
+      "type": 3,
+      "api": "csp_cupfox_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/cupfox-xptv-9cdd8a.js"
+    },
+    {
+      "name": "🎞️ 荐片·Speedo",
+      "type": 3,
+      "api": "csp_jianpian_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/jianpian-xptv-9cdd8a.js"
+    },
+    {
+      "name": "📺 低端影视·Speedo",
+      "type": 3,
+      "api": "csp_ddys_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/ddys-xptv-9cdd8a.js"
+    },
+    {
+      "name": "🌾 农民影视·Speedo",
+      "type": 3,
+      "api": "csp_wwgz_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/wwgz-xptv-9cdd8a.js"
+    },
+    {
+      "name": "🇰🇷 韩剧网·Speedo",
+      "type": 3,
+      "api": "csp_9hanju_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/9hanju-xptv-9cdd8a.js"
+    },
+    {
+      "name": "☁️ 趣盘搜·Speedo",
+      "type": 3,
+      "api": "csp_qps_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/qps-xptv-9cdd8a.js"
+    },
+    {
+      "name": "☁️ 人人电影网·Speedo",
+      "type": 3,
+      "api": "csp_rrdynb_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/rrdynb-xptv-9cdd8a.js"
+    },
+    {
+      "name": "✈️ TG搜索·Speedo",
+      "type": 3,
+      "api": "csp_tgs_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/tgs-xptv-9cdd8a.js"
+    },
+    {
+      "name": "🧸 玩偶哥哥·Speedo",
+      "type": 3,
+      "api": "csp_wogg_speedo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/wogg-xptv-9cdd8a.js"
+    },
+    {
+      "name": "🍋 黄果短剧·Speedo",
+      "type": 3,
+      "api": "csp_huangguo",
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/huangguo-share-xptv-9cdd8a.js"
+    }
+  ]
+}
